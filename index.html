@@ -2,7 +2,7 @@
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kickaviz</title>
-<meta name="description" content="Le site pouvant develloper la vision de jeu au football,collectioner des cartes de joueurs connus,crée ton equipe de reve et ameliore ton niveau physique, cree tes propre entrainements personalisée en fonction de ton poste. Ameliore ta carte suivant ton championnat et tout sa gratuitement">
+<meta name="description" content="Le quiz de vision de jeu pour footballeurs : 11 postes, cartes de joueurs à collectionner, entraînements et défi du jour.">
 <meta name="theme-color" content="#0b1220">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Kickaviz">
 <meta property="og:title" content="Kickaviz – Augmente ton niveau au foot">
@@ -51,19 +51,19 @@ svg.pitch{width:100%;height:auto;border-radius:12px;display:block}
 #bar b{font:800 1.1rem Georgia,serif;cursor:pointer}#bar button{background:var(--card);border:1px solid var(--bd);border-radius:12px;width:42px;height:42px;font-size:1.2rem;color:var(--tx)}
 .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 8%,color-mix(in srgb,var(--ac) 50%,#fff) 0,transparent 45%),linear-gradient(160deg,color-mix(in srgb,var(--ac) 70%,#000),color-mix(in srgb,var(--ac) 30%,#000));color:#fff;border-radius:24px;padding:26px 20px 22px;box-shadow:0 12px 30px color-mix(in srgb,var(--ac) 30%,transparent)}
 .hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 38px,rgba(255,255,255,.05) 38px 76px);pointer-events:none}
-.hero>*{position:relative;z-index:1}.hero h1{font: size 3.6em;rem;margin: 6px;px 0}.hero .ball{font-size:2.6rem}.hero .tg{font-weight:700;font-size:1.1rem}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chips span{background:rgba(255,255,255,.17);border: radius 30px;px;padding:5px 12px;font-size:.85rem}
-.cta{background:#fff;color:#111;border:0;border: radius 15px;px;padding:14px 24px;font-weight:800;font-size:1rem}
+.hero>*{position:relative;z-index:1}.hero h1{font-size:2.4rem;margin:4px 0}.hero .ball{font-size:2.6rem}.hero .tg{font-weight:700;font-size:1.1rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chips span{background:rgba(255,255,255,.17);border-radius:20px;padding:5px 12px;font-size:.85rem}
+.cta{background:#fff;color:#111;border:0;border-radius:14px;padding:14px 24px;font-weight:800;font-size:1rem}
 .card{border-radius:18px}.pos{padding:14px;border-radius:16px;box-shadow:0 3px 0 var(--bd)}.pos:active{transform:scale(.97)}.ab{padding:8px 0;min-width:48px;font-size:.9rem}
 .score{display:flex;justify-content:space-between;background:#0f172a;color:#fff;border-radius:14px;padding:10px 16px;margin-bottom:8px}
 .ring{width:150px;height:150px;border-radius:50%;margin:8px auto;display:grid;place-items:center}.ring>div{width:118px;height:118px;border-radius:50%;background:var(--card);display:grid;place-items:center}
 #sheet{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;z-index:20}#sheet[hidden]{display:none}#sheet>div{background:var(--bg);width:100%;max-width:640px;margin:0 auto;border-radius:24px 24px 0 0;padding:18px 16px calc(24px + env(safe-area-inset-bottom,0px));max-height:88%;overflow:auto}
-.opt{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}.opt button{border:2px solid var(--bd);background:var(--card);color:var(--tx);border-radius：12px;padding:8px 14px}.opt button.on{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 15%,var(--card))}.opt .sw{width:38px;height：38px;border-radius：50%;padding：0;border：3px solid var(--bd)}.opt .sw.on{border-color：var(--tx)}
+.opt{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}.opt button{border:2px solid var(--bd);background:var(--card);color:var(--tx);border-radius:12px;padding:8px 14px}.opt button.on{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 15%,var(--card))}.opt .sw{width:38px;height:38px;border-radius:50%;padding:0;border:3px solid var(--bd)}.opt .sw.on{border-color:var(--tx)}
 #dock input{border-radius:14px}.btn{border-radius:14px}
 .hero{background:radial-gradient(ellipse 55% 45% at 18% 0,rgba(255,255,255,.4),transparent 65%),radial-gradient(ellipse 55% 45% at 82% 0,rgba(255,255,255,.3),transparent 65%),linear-gradient(180deg,#070d1f,#10294a 62%,color-mix(in srgb,var(--ac) 40%,#0b1226));text-align:center;padding:34px 18px 76px;border-radius:28px}
 .hero::after{inset:auto 0 0 0;height:50px;background:repeating-linear-gradient(90deg,color-mix(in srgb,var(--ac) 75%,#000) 0 32px,color-mix(in srgb,var(--ac) 58%,#000) 32px 64px)}
-.hero .ball{display:inline-block;font: size 3.6em;rem;animation:bnc 1.6s ease-in-out infinite}@keyframes bnc{50%{transform:translateY(-16px) rotate(180deg)}}
-.hero h1{font-size:2.6rem;letter-spacing:-1px;text-shadow:0 0 30px color-mix(in srgb,var(--ac) 80%,#fff)}.chips{justify-content:center}
+.hero .ball{display:inline-block;font-size:3.2rem;animation:bnc 1.3s ease-in-out infinite}@keyframes bnc{50%{transform:translateY(-16px) rotate(180deg)}}
+.hero h1{font-size:2.6rem;letter-spacing:-1px;text-shadow:0 0 24px color-mix(in srgb,var(--ac) 80%,#fff)}.chips{justify-content:center}
 .cta{animation:gl 2s infinite}@keyframes gl{50%{box-shadow:0 0 0 9px rgba(255,255,255,.22)}}
 @media (prefers-reduced-motion:reduce){.hero .ball,.cta{animation:none}}
 .tac{position:relative;aspect-ratio:3/3.7;border-radius:22px;background:repeating-linear-gradient(0deg,#2f8f4e 0 12.5%,#299046 12.5% 25%);border:3px solid rgba(255,255,255,.85);overflow:hidden;box-shadow:0 10px 26px rgba(0,0,0,.25)}
@@ -83,14 +83,14 @@ svg.pitch{width:100%;height:auto;border-radius:12px;display:block}
 main{padding-bottom:130px}
 #nav{display:none!important}
 .tac::before,.tac::after{pointer-events:none}.dot{z-index:2}
-#vest{position:fixed;inset:0;z-index:30;background:linear-gradient(180deg,#031029,#060b13);color:#fff;overflow:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 16px 30px}#vest[hidden]{display:none}
+#vest{position:fixed;inset:0;z-index:30;background:linear-gradient(180deg,#0b1220,#1e293b);color:#fff;overflow:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 16px 30px}#vest[hidden]{display:none}
 .vh{display:flex;justify-content:space-between;align-items:center;max-width:640px;margin:0 auto 16px}.vh b{font:800 1.4rem Georgia,serif}.vh .btn{color:#fff;border-color:#64748b}
 .lks{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:640px;margin:0 auto}
-.lkr{position:relative;height:150px;border: radius 20px;px;border:2px solid #64748b;background:linear-gradient(180deg,#475569,#334155);color:#fff;padding:34px 8px 8px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:inset 0 0 0 4px rgba(0,0,0,.18),0 8px 16px rgba(0,0,0,.4)}
+.lkr{position:relative;height:150px;border-radius:12px;border:2px solid #64748b;background:linear-gradient(180deg,#475569,#334155);color:#fff;padding:34px 8px 8px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:inset 0 0 0 4px rgba(0,0,0,.18),0 8px 16px rgba(0,0,0,.4)}
 .lkr .vent{position:absolute;top:8px;left:14px;right:14px;height:14px;background:repeating-linear-gradient(90deg,#1e293b 0 6px,transparent 6px 12px);border-radius:3px}
-.lkr .ic{font-size:2.2rem}.lkr small{opacity:.75;font-size:.72rem}.lkr em{position:absolute;right:8px;bottom:6px;font: size 2.68rem;opacity:.8;font-style:technique}.lkr:active{transform:translateY(2px)}
+.lkr .ic{font-size:2.2rem}.lkr small{opacity:.75;font-size:.72rem}.lkr em{position:absolute;right:8px;bottom:6px;font-size:.68rem;opacity:.6;font-style:normal}.lkr:active{transform:translateY(2px)}
 #bar #mn{margin-right:8px}
-.bn{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:0 16px 8px;padding:10px 14px;background:#1a0b2e(in srgb,var(--gold) 22%,var(--card));border-radius:14px}.bn span{flex:1;font-size:.88rem}
+.bn{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:0 16px 8px;padding:10px 14px;background:color-mix(in srgb,var(--gold) 22%,var(--card));border-radius:14px}.bn span{flex:1;font-size:.88rem}
 .sh{background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 60%,#000),#0f172a);color:#fff;border-radius:20px;padding:16px;margin:6px 0 12px}.sh b{font:800 1.3rem Georgia,serif}.sh p{margin:4px 0 0;opacity:.88}
 .fld{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0}.fld input{width:110px;font:inherit;padding:10px;border-radius:10px;border:2px solid var(--bd);background:var(--bg);color:var(--tx)}
 .lad{display:flex;flex-direction:column;gap:6px;margin:8px 0}.rung{display:flex;align-items:center;gap:10px;background:var(--card);border:2px solid var(--bd);border-radius:12px;padding:10px 12px;color:var(--tx);text-align:left}.rung b{min-width:38px}.rung span{flex:1;color:var(--mu);font-size:.85rem}.rung em{font-style:normal;font-weight:800}.rung.on{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 14%,var(--card))}
@@ -117,9 +117,9 @@ main{padding-bottom:130px}
 .sp{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--rc);animation:rise 2.4s ease-out infinite}@keyframes rise{from{transform:translateY(0) scale(1);opacity:1}to{transform:translateY(-70vh) scale(.2);opacity:0}}
 
 #pk.t0 .rays{display:none}.t0 .packb{animation-duration:.9s}.t0 .fcard{animation:slup .6s ease-out;box-shadow:0 0 30px var(--rc)}@keyframes slup{from{transform:translateY(80px) scale(.9);opacity:0}}
-#pk.t1 .rays{animation-duration:26s;opacity:.3}.t1 .packb{animation: duration 2.2em;s}.t1 .fcard{animation:flp .9s cubic-bezier(.2,.8,.2,1)}
-#pk.t2 .rays{animation-duration:8s;opacity:.7}.t2 .packb{animation: duration 2em;5s}
-#pk.t3 .rays{animation-duration:4s;opacity:.9}.t3 .packb{animation: duration 3.5em;s}.t3 .fcard{animation:lgd 1.4s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 110px 20px var(--rc)}
+#pk.t1 .rays{animation-duration:26s;opacity:.3}.t1 .packb{animation-duration:1.3s}.t1 .fcard{animation:flp .9s cubic-bezier(.2,.8,.2,1)}
+#pk.t2 .rays{animation-duration:8s;opacity:.7}.t2 .packb{animation-duration:1.5s}
+#pk.t3 .rays{animation-duration:4s;opacity:.9}.t3 .packb{animation-duration:2.3s}.t3 .fcard{animation:lgd 1.4s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 110px 20px var(--rc)}
 @keyframes lgd{0%{transform:translateY(-120vh) rotate(25deg) scale(1.4);opacity:0}60%{transform:translateY(14px) scale(1.06);opacity:1}100%{transform:none}}
 #pk.shk .pkst{animation:scr .5s linear 3}@keyframes scr{20%{transform:translate(-9px,5px)}40%{transform:translate(9px,-7px)}60%{transform:translate(-7px,-5px)}80%{transform:translate(7px,7px)}}
 .ring{position:absolute;left:50%;top:50%;width:20px;height:20px;margin:-10px 0 0 -10px;border:5px solid var(--rc);border-radius:50%;animation:rg 1.3s ease-out forwards;z-index:3}@keyframes rg{to{transform:scale(70);opacity:0}}
@@ -141,7 +141,7 @@ html[data-calm] *,html[data-calm] *::before,html[data-calm] *::after{animation:n
 @media (prefers-reduced-motion:reduce){.packb,.fcard,.flg,.posb,.rays,.sweep,.sp{animation:none}}
 .qo{display:grid;gap:10px;margin-top:12px}.qb{text-align:left;background:var(--card);border:2px solid var(--bd);border-radius:14px;padding:12px 14px;color:var(--tx);font:inherit}.qb.qy{border-color:#16a34a;background:color-mix(in srgb,#16a34a 22%,var(--card))}.qb.qn{border-color:#dc2626;background:color-mix(in srgb,#dc2626 20%,var(--card))}.qb.qx{opacity:.55}
 
-/* ===== CARTES V3 : holo, 3D, particules ===== */
+/* ===== CARTES V2 : holo, 3D, particules ===== */
 @property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
 @keyframes spinAng{to{--ang:360deg}}
 @keyframes holoDrift{from{background-position:0% 0%}to{background-position:100% 100%}}
@@ -565,7 +565,7 @@ h2{display:flex;align-items:center;gap:8px}h2::after{content:"";flex:1;height:2p
 .btn.o{background:transparent;box-shadow:none}.btn[disabled]{filter:grayscale(.6);opacity:.55;box-shadow:none}
 .hero{background:linear-gradient(135deg,#052e16,#15803d 55%,#facc15 180%);box-shadow:0 14px 40px rgba(21,128,61,.4);position:relative;overflow:hidden;border-radius:22px}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,transparent 0 38px,rgba(255,255,255,.14) 38px 41px,transparent 41px),linear-gradient(90deg,transparent 49.5%,rgba(255,255,255,.12) 49.5% 50.5%,transparent 50.5%);pointer-events:none}
-.hero::after{content:"⚽";position:absolute;right:18px;top:10px;font-size:3.6rem;animation:bounce 2.2s ease-in-out infinite;filter:drop-shadow(0 8px 6px rgba(0,0,0,.35))}
+.hero::after{content:"⚽";position:absolute;right:14px;top:8px;font-size:2.6rem;animation:bounce 2.2s ease-in-out infinite;filter:drop-shadow(0 8px 6px rgba(0,0,0,.35))}
 .hero>*{position:relative}
 .tag,.ab{box-shadow:0 2px 8px rgba(0,0,0,.18)}
 .bar,.prog{box-shadow:inset 0 1px 3px rgba(0,0,0,.2)}.bar i,.prog i{background:linear-gradient(90deg,var(--ac),var(--gold))}
@@ -574,8 +574,8 @@ svg.pitch{box-shadow:var(--sh)}
 @keyframes up{from{opacity:0;transform:translateY(14px)}}
 @keyframes bounce{50%{transform:translateY(-12px) rotate(25deg)}}
 #splash{position:fixed;inset:0;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(circle at 50% 40%,#15803d,#052e16);color:#fff;transition:opacity .5s,visibility .5s}
-#splash b{font-size:6rem;animation:bounce 1s ease-in-out infinite}#splash span{font-weight:900;font-size:1.8rem;letter-spacing:.06em}#splash small{opacity:.75}
-#splash.x{opacity: 5;visibility:hidden}
+#splash b{font-size:4rem;animation:bounce 1s ease-in-out infinite}#splash span{font-weight:900;font-size:1.8rem;letter-spacing:.06em}#splash small{opacity:.75}
+#splash.x{opacity:0;visibility:hidden}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#splash{display:none}}
 </style>
 <style id="skin2">
@@ -587,7 +587,7 @@ body::before{content:"";position:fixed;inset:-20%;z-index:-1;background:conic-gr
 main>h1{background:linear-gradient(90deg,var(--tx),var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent;font-size:2.2rem}
 #bar{top:calc(env(safe-area-inset-top,0px) + 8px);margin:8px auto 0;width:calc(100% - 24px);border-radius:22px;padding:8px 10px 8px 12px;border:1px solid color-mix(in srgb,var(--ac) 25%,var(--bd));box-shadow:0 10px 30px rgba(0,0,0,.18)}
 #bar b{font:900 1.2rem "Segoe UI",system-ui,sans-serif}
-#bar button{border-radius:14px;transition:transform .2s,background .2s}#bar button:hover{transform:rotate(20deg) scale(2.50);background:color-mix(in srgb,var(--ac) 20%,var(--card))}
+#bar button{border-radius:14px;transition:transform .2s,background .2s}#bar button:hover{transform:rotate(12deg) scale(1.08);background:color-mix(in srgb,var(--ac) 20%,var(--card))}
 #nav{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:616px;margin:0 auto;border-radius:28px;border:1px solid color-mix(in srgb,var(--ac) 30%,var(--bd));padding:6px;gap:4px;box-shadow:0 14px 40px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.04) inset}
 #nav button{border-radius:22px;padding:7px 0;transition:background .25s,color .25s,transform .2s;position:relative}
 #nav button b{display:block;font-size:1.3rem;transition:transform .25s}
@@ -686,34 +686,53 @@ main>h1{background:linear-gradient(90deg,var(--tx),var(--ac));-webkit-background
 #pk .fcard.ev-icon{background:linear-gradient(145deg,#ffffff,#fff6d6 28%,#f5c542 52%,#fffdf5 76%,#d4a017);background-size:220% 220%;color:#3b2a05;--gl:229,231,235;--ho:.3}
 #pk .fcard.ev-icon .fin{border-color:rgba(120,85,10,.6)}#pk .fcard.ev-icon::before{background:conic-gradient(from var(--ang),#ffffff,#fff6d6,#f5c542,#fffdf5,#d4a017,#ffffff)}
 </style>
-</head><style>
-/* 1. Ballon : vrai rebond, il s'écrase en bas et ralentit en haut */
+<style>
+/* ===== STYLE FUTURISTE : pour l'enlever, supprime ce bloc entier ===== */
+body{font-family:"Segoe UI",system-ui,sans-serif;background:radial-gradient(60% 40% at 10% 0%,color-mix(in srgb,var(--ac) 22%,transparent),transparent 70%),radial-gradient(50% 40% at 95% 15%,rgba(139,92,246,.22),transparent 70%),var(--bg);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(color-mix(in srgb,var(--tx) 6%,transparent) 1px,transparent 1px) 0 0/34px 34px,linear-gradient(90deg,color-mix(in srgb,var(--tx) 6%,transparent) 1px,transparent 1px) 0 0/34px 34px}
+html{scrollbar-width:thin;scrollbar-color:var(--ac) transparent}
+::selection{background:var(--ac);color:var(--ac2)}
+h1,h2,#bar b,.big{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;text-transform:uppercase;letter-spacing:.08em}
+h1,.hero h1{text-shadow:0 0 18px color-mix(in srgb,var(--ac) 70%,transparent)}
+h2::before{content:"// ";color:var(--ac)}
+#bar b{animation:neon 3s ease-in-out infinite}
+@keyframes neon{50%{text-shadow:0 0 16px var(--ac)}}
+@media (prefers-reduced-motion:reduce){#bar b{animation:none}}
+.card,.qc,.sh,.seg button,.pos{background:linear-gradient(145deg,color-mix(in srgb,var(--card) 88%,transparent),color-mix(in srgb,var(--card) 62%,transparent));border:1px solid color-mix(in srgb,var(--ac) 38%,transparent);box-shadow:0 0 0 1px rgba(255,255,255,.03) inset,0 10px 30px rgba(0,0,0,.25);backdrop-filter:blur(12px)}
+.card:hover,.seg button:hover,.pos:hover{border-color:var(--ac);box-shadow:0 0 22px color-mix(in srgb,var(--ac) 45%,transparent)}
+.btn:not(.o){background:linear-gradient(135deg,var(--ac),color-mix(in srgb,var(--ac) 50%,#8b5cf6));color:var(--ac2);text-transform:uppercase;letter-spacing:.08em;box-shadow:0 0 18px color-mix(in srgb,var(--ac) 60%,transparent)}
+.btn.o{background:transparent;color:var(--ac);border:1px solid var(--ac);text-transform:uppercase;letter-spacing:.08em}
+.prog i,.bar i{background:linear-gradient(90deg,var(--ac),#8b5cf6);box-shadow:0 0 10px var(--ac)}
+.tag,.ab{letter-spacing:.06em;box-shadow:0 0 10px color-mix(in srgb,var(--ac) 55%,transparent)}
+#bar,#nav{border-color:color-mix(in srgb,var(--ac) 45%,transparent);box-shadow:0 0 24px -8px var(--ac)}
+#nav{background:color-mix(in srgb,var(--card) 70%,transparent);backdrop-filter:blur(16px)}
+#nav button.on{color:var(--ac);text-shadow:0 0 12px var(--ac)}
+#dock input:focus,.fld input:focus{border-color:var(--ac);box-shadow:0 0 14px color-mix(in srgb,var(--ac) 50%,transparent)}
+/* ===== FIN DU STYLE FUTURISTE ===== */
+</style><style>
+/* Ballon : vrai rebond, il s'écrase en bas et ralentit en haut */
 @keyframes bnc{
   0%,100%{transform:translateY(0) scale(1.15,.85);animation-timing-function:cubic-bezier(.2,.7,.3,1)}
   50%{transform:translateY(-26px) rotate(180deg) scale(1);animation-timing-function:cubic-bezier(.7,0,.8,.3)}
 }
 
-/* 2. Gros bouton : une onde qui s'étend au lieu d'un simple clignotement */
+/* Bouton principal : une onde qui s'étend, au lieu d'un simple clignotement */
 @keyframes gl{
   0%{box-shadow:0 0 0 0 rgba(255,255,255,.5)}
   100%{box-shadow:0 0 0 18px rgba(255,255,255,0)}
 }
 .cta{animation:gl 1.8s infinite}
 
-/* 3. Boutons et cartes : ils réagissent au survol et au clic */
-.btn,.pos,.card,.seg button{transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .25s,filter .2s}
-@media (hover:hover){
-  .btn:not([disabled]):hover,.pos:hover,.seg button:hover{transform:translateY(-2px);filter:brightness(1.08)}
-  .card:hover{transform:translateY(-3px)}
-}
-.btn:not([disabled]):active,.pos:active,.seg button:active{transform:scale(.96)}
-
-/* 4. Défilement doux quand tu changes de section */
-html{scroll-behavior:smooth}
-
-/* On respecte les personnes qui désactivent les animations */
-@media (prefers-reduced-motion:reduce){.hero .ball,.cta{animation:none}}
-</style><body><div id="splash"><b>⚽</b><span>KICKAVIZ</span><small>Deviens un vrai pro</small></div><header id="bar"><button id="mn" aria-label="Menu">☰</button><b id="logo">⚽ Kickaviz</b><button id="set" aria-label="Paramètres">⚙️</button></header><div id="ban"></div><div id="vest" hidden></div><div id="pk" hidden></div><main id="app"></main><div id="sheet" hidden></div>
+/* Cartes et boutons : mouvement doux au survol */
+.card,.pos,.btn{transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
+.card:hover,.pos:hover{transform:translateY(-3px)}
+</style>
+</head><style>
+.hero .ball{font-size:5rem}
+@keyframes bnc{50%{transform:translateY(-30px) rotate(360deg)}}
+</style><style>
+.btn{border-radius:0}
+</style><body><div id="splash"><b>⚽</b><span>KICKAVIZ</span><small>Deviens une légende</small></div><header id="bar"><button id="mn" aria-label="Menu">☰</button><b id="logo">⚽ Kickaviz</b><button id="set" aria-label="Paramètres">⚙️</button></header><div id="ban"></div><div id="vest" hidden></div><div id="pk" hidden></div><main id="app"></main><div id="sheet" hidden></div>
 <div id="dock" hidden><input id="ans" placeholder="Écris ta réponse ici…" autocomplete="off"><button class="btn" id="go">Valider</button></div>
 <nav id="tb" hidden><span class="ind"></span><button data-t="0"><i>🏟️</i><span>Terrain</span></button><button data-t="1"><i>🃏</i><span>Cartes</span></button><button data-t="2" class="mid"><i>🔥</i><span>Défi</span></button><button data-t="3"><i>🛒</i><span>Boutique</span><b class="cn"></b></button><button data-t="4"><i>🚪</i><span>Plus</span></button></nav>
 <nav id="nav" hidden><button><b>💪</b><span>Physique</span></button><button><b>⚽</b><span>Vision</span></button><button><b>🃏</b><span>Mes cartes</span></button><button><b>⭐</b><span>Ma carte</span></button></nav>
@@ -1383,7 +1402,7 @@ function home(){
  app.querySelectorAll(".pos").forEach(b=>b.onclick=()=>start(b.dataset.k));
  app.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{LV=+b.dataset.l;try{localStorage.setItem("vdjlv",LV)}catch(e){}app.querySelectorAll(".seg button").forEach(x=>x.classList.toggle("on",x==b))});
  scrollTo(0,0)}
-const ACS=["#14b8a6","#582662","#02b74d","#08679f","#16a34a","#2563eb","#ea580c","#7c3aed","#dc2626","#0891b2","#db2777","#ca8a04","#0d9488","#475569","#84cc16"];
+const ACS=["#16a34a","#2563eb","#ea580c","#7c3aed","#dc2626","#0891b2","#db2777","#ca8a04","#0d9488","#475569","#84cc16"];
 let S={fn:0,th:0,ac:0,lg:"fr",fs:1,ra:0,ct:1,hn:0,cm:0,lo:0},cur=()=>{};try{Object.assign(S,JSON.parse(localStorage.getItem("vdjs")||"{}"))}catch(e){}
 const TX={fr:{title:"Kickaviz",tag:"Lis le jeu comme un pro 🔥",sub:"10 situations de match, une note sur 20 et des corrections pour progresser.",s1:"postes",s2:"situations",s3:"niveaux",cta:"Commencer",lv:"1. Ton niveau",ps:"2. Ton poste",pr:"Ta progression",last:"Derniers quiz",none:"Fais ton premier quiz : ta progression par type d’action apparaîtra ici.",lvn:["Débutant","Confirmé","Pro","Hardcore"],lvd:["QCM + indice","Notation standard","Chrono, notation stricte","Questions très dures"],grp:["Gardien","Défense","Milieu","Attaque"],ph:"Écris ta réponse ici…",ok:"Valider",q:"Question",hint:n=>`Indice : ta réponse contient ${n} idées.`,score:"Ta note",corr:"Corrections pour progresser",exp:"Réponse attendue",nxt:"Pour la prochaine fois",miss:"Idées oubliées",you:"Ta réponse",good:"Bien vu !",again:"Rejouer",home:"Accueil et progression",m:["Parfait, tu lis le jeu comme un pro !","Très bien, il reste quelques détails.","Bonne base. Lis les corrections et recommence.","Pas grave : les corrections te donnent la méthode."],set:"Paramètres",th:"Thème",tho:["Auto","Clair","Sombre","Bleu nuit","Sable"],ac:"Couleur",lg:"Langue",lgn:"Change l’interface. Les questions restent en français pour l’instant.",fs:"Taille du texte",rs:"Effacer ma progression",rsq:"Appuie encore pour confirmer",done:"Fermer"},
 en:{title:"Kickaviz",tag:"Read the game like a pro 🔥",sub:"10 match situations, a score out of 20 and corrections to help you improve.",s1:"positions",s2:"situations",s3:"levels",cta:"Start",lv:"1. Your level",ps:"2. Your position",pr:"Your progress",last:"Latest quizzes",none:"Take your first quiz: your progress by action type will show here.",lvn:["Beginner","Intermediate","Pro","Hardcore"],lvd:["Hint + lenient marking","Standard marking","Timer, strict marking","Very hard questions"],grp:["Goalkeeper","Defence","Midfield","Attack"],ph:"Type your answer here…",ok:"Submit",q:"Question",hint:n=>`Hint: your answer contains ${n} ideas.`,score:"Your score",corr:"Corrections to improve",exp:"Expected answer",nxt:"Next time",miss:"Missing ideas",you:"Your answer",good:"Well spotted!",again:"Play again",home:"Home and progress",m:["Perfect, you read the game like a pro!","Very good, a few details left.","Good start. Read the corrections and try again.","No worries: the corrections show you the method."],set:"Settings",th:"Theme",tho:["Auto","Light","Dark","Navy","Sand"],ac:"Colour",lg:"Language",lgn:"Changes the interface. Quiz questions stay in French for now.",fs:"Text size",rs:"Clear my progress",rsq:"Tap again to confirm",done:"Close",cat:{"Sans ballon":"Off the ball","Offensif":"Attacking","Défensif":"Defending","Contre-attaque":"Counter-attack"}}};
@@ -1699,7 +1718,7 @@ function drawP(k,ix){
  const tiers=PL[k].split(";").map(s=>s.split(",").map(x=>{const i=x.lastIndexOf(" ");return{n:x.slice(0,i),f:x.slice(i+1)}}));let j=ix;while(!(tiers[j]&&tiers[j].length)&&j>0)j--;
  const own=new Set(P.cards.map(c=>c.p)),a=tiers[j],fr=a.filter(p=>!own.has(p.n+" "+p.f)),pool=fr.length?fr:a,p=pool[Math.random()*pool.length|0],h=[...p.n].reduce((s,ch)=>s+ch.charCodeAt(0),0);
  return{...p,ix:j,r:[70,77,85,92][j]+h%7}}
-const CODES={VICTOIRE:{coins:200},SUPERBALLONS:{coins:1212},VISIONFOOT:{pack:2},LHR:{n:"Eden Hazard",f:"🇧🇪",k:"ALG",ix:3},OG:{n:"Luka Modrić",f:"🇭🇷",k:"M",ix:3},ARGENTINE:{n:"Diego Maradona",f:"🇦🇷",k:"MOC",ix:3},CDM:{coins:800},KICKAVIZ:{coins:200},GOAL:{coins:50},GOLAZO:{coins:100},NOEL:{n:"Kylian Mbappé",f:"🇫🇷",k:"BU",ix:2},ICONE:{disc:1}};
+const CODES={PSG:{ch:[{n:"Bradley Barcola",f:"🇫🇷",k:"ALG",ix:2},{n:"Désiré Doué",f:"🇫🇷",k:"ALD",ix:2},{n:"Marquinhos",f:"🇧🇷",k:"D",ix:2}]},VISIONFOOT:{pack:2},LHR:{n:"Eden Hazard",f:"🇧🇪",k:"ALG",ix:3},OG:{n:"Luka Modrić",f:"🇭🇷",k:"M",ix:3},ARGENTINE:{n:"Diego Maradona",f:"🇦🇷",k:"MOC",ix:3},CDM:{coins:800},KICKAVIZ:{coins:200},GOAL:{coins:50},GOLAZO:{coins:100},NOEL:{n:"Kylian Mbappé",f:"🇫🇷",k:"BU",ix:2},ICONE:{disc:1}};
 const PRC=[100,150,250,400],GAIN=[10,50,100,200];
 const DK=n=>new Date(Date.now()-n*864e5).toISOString().slice(0,10),DRW=[20,30,40,60,80,100],VAL=[15,40,80,160];
 const dupInfo=()=>{const seen={},ex=[];P.cards.forEach((c,i)=>{if(seen[c.p])ex.push(i);else seen[c.p]=1});return{ex,v:ex.reduce((a,i)=>a+VAL[P.cards[i].ix||0],0)}};
@@ -2142,7 +2161,6 @@ v.hidden=false;v.innerHTML=`<div class="vh"><b>Menu</b><button class="btn o" id=
 v.querySelectorAll(".mrow").forEach(b=>b.onclick=()=>{closeMenu();F[+b.dataset.m]()});$("#vx").onclick=closeMenu;v.scrollTo(0,0)};
 const EVT=[{id:"ucl",t:2,n:"Ligue des champions",e:"⭐",p:600,d:"Carte spéciale · début de la LDC"},{id:"toty",t:2,n:"Team of the Year",e:"🏆",p:900,d:"Carte dorée et bleue · confettis dorés"},{id:"icon",t:3,n:"Événement Icône",e:"👑",p:1200,d:"Carte Icône · légende du foot"}];
 const _pe=packAnim;packAnim=function(f){_pe(f);const p=st.pc,pk=$("#pk");if(p&&p.ev&&pk){const EC={toty:["#3b82f6","#2563eb","#ffd76a","#3b82f6"],ucl:["#8b5cf6","#6d28d9","#a5b4fc","#3b82f6"],icon:["#f5c542","#fff8dc","#f5c542","#ffffff"]}[p.ev];[["--rc",EC[0]],["--tc",EC[1]],["--s1",EC[2]],["--s2",EC[3]]].forEach(x=>pk.style.setProperty(x[0],x[1]));
-pk.insertAdjacentHTML("beforeend",`<style>#pk .grass{background:linear-gradient(180deg,rgba(0,0,0,.55),transparent 60%),repeating-linear-gradient(90deg,${EC[1]} 0 7%,${EC[0]} 7% 14%)}</style>`);
 const CF={toty:["#ffd76a","#f5b301","#ffe9a8","#fff3c4","#e9b949","#3b82f6","#2563eb"],ucl:["#3b82f6","#2563eb","#60a5fa","#8b5cf6","#6d28d9","#a78bfa"],icon:["#ffffff","#fff8dc","#ffd76a","#f5c542","#e9b949","#fffdf5"]}[p.ev];
 const burst=n=>pk.insertAdjacentHTML("beforeend",Array.from({length:n},()=>`<i class="cf" style="left:${Math.random()*100}%;background:${CF[Math.random()*CF.length|0]};animation-delay:${(Math.random()*3).toFixed(2)}s;animation-duration:${(2.4+Math.random()*2).toFixed(2)}s"></i>`).join(""));
 burst(80);
@@ -2157,56 +2175,9 @@ app.querySelectorAll("[data-ev]").forEach(b=>b.onclick=()=>{const e=EVT[+b.datas
 const k=($("#shp")||{}).value||ORD[Math.random()*ORD.length|0],pp={...drawP(k,e.t),ev:e.id};P.coins-=e.p;P.cards.push({k,s:0,ix:pp.ix,d:day(),p:pp.n+" "+pp.f,b:1,ev:e.id});P.cards=P.cards.slice(-300);psave();st=Object.assign({},st,{k,pc:pp});tabShop();packAnim(true)})};
 const _tcs=tabCards;tabCards=function(){_tcs();app.querySelectorAll(".mc[data-c]").forEach(m=>{const n=(m.querySelector("span")||{}).textContent,c=P.cards.find(c=>c.ev&&c.p.startsWith(n+" "));if(c){m.classList.add("ev-"+c.ev);const sm=m.querySelector("small");if(sm)sm.textContent=AB[c.k]+" · "+(c.ev=="toty"?"TOTY":c.ev=="icon"?"ICÔNE":"LDC")}})};
 const _pa=packAnim;packAnim=function(f){try{const i=st.pc.ix;vib([[25],[30,40,30],[40,40,40,40,120],[80,60,80,60,80,60,250]][i]);setTimeout(()=>vib([[40],[60],[90,40,90],[200,60,300]][i]),[900,1500,2100,2800][i])}catch(e){}return _pa(f)};
-// ---- CLUB DU JOUEUR : affiché pendant l'ouverture de carte, juste sous le poste
-// Pour corriger un club : déplace le nom du joueur dans la ligne du bon club.
-// Pour mettre un vrai logo : mets l'image dans un dossier "clubs" avec la clé du club (ex : clubs/psg.png)
-const CLUBS={
-psg:["Paris Saint-Germain","#004170","#da291c","PSG","Presnel Kimpembe,Marquinhos,Achraf Hakimi,Nuno Mendes,Désiré Doué,Ousmane Dembélé,Bradley Barcola,Khvicha Kvaratskhelia"],
-rma:["Real Madrid","#e8e8ee","#febe10","RMA","Thibaut Courtois,Antonio Rüdiger,Sergio Ramos,Trent Alexander-Arnold,Ferland Mendy,Roberto Carlos,Marcelo,Casemiro,Aurélien Tchouaméni,Federico Valverde,Toni Kroos,Jude Bellingham,Zinedine Zidane,Luís Figo,Vinícius Júnior,Kylian Mbappé,Karim Benzema,Iker Casillas"],
-fcb:["FC Barcelone","#a50044","#004d98","FCB","Wojciech Szczęsny,Jules Koundé,Frenkie de Jong,Pedri,Lamine Yamal,Raphinha,Robert Lewandowski,Xavi,Andrés Iniesta,Dani Alves,Sergio Busquets,Ronaldinho,Samuel Umtiti"],
-liv:["Liverpool","#c8102e","#f6eb61","LFC","Alisson,Virgil van Dijk,Andy Robertson,Steven Gerrard,Mohamed Salah,Florian Wirtz"],
-mci:["Manchester City","#6cabdd","#1c2c5b","MCI","Rúben Dias,Kyle Walker,Rodri,Erling Haaland"],
-mun:["Manchester United","#da291c","#fbe122","MUN","Bruno Fernandes,Ryan Giggs"],
-ars:["Arsenal","#ef0107","#ffffff","ARS","William Saliba,Declan Rice,Martin Ødegaard,Bukayo Saka,Thierry Henry,Patrick Vieira,Ashley Cole"],
-che:["Chelsea","#034694","#ffffff","CHE","Reece James,Cole Palmer,Eden Hazard,Didier Drogba,Claude Makelélé"],
-bay:["Bayern Munich","#dc052d","#0066b2","BAY","Manuel Neuer,Alphonso Davies,Jamal Musiala,Serge Gnabry,Harry Kane,Franz Beckenbauer,Gerd Müller,Arjen Robben"],
-mil:["AC Milan","#fb090b","#111111","MIL","Mike Maignan,Paolo Maldini,Cafu,Adrien Rabiot,Luka Modrić,Rafael Leão,Zlatan Ibrahimović"],
-int:["Inter Milan","#0068a8","#111111","INT","Lautaro Martínez,Ronaldo Nazário"],
-juv:["Juventus","#f4f4f4","#111111","JUV","Gianluigi Buffon,Lilian Thuram,Dušan Vlahović,Alessandro Del Piero"],
-nap:["Naples","#12a0d7","#ffffff","NAP","Diego Maradona,Kevin De Bruyne"],
-atm:["Atlético de Madrid","#cb3524","#272e61","ATM","Antoine Griezmann"],
-ava:["Aston Villa","#670e36","#95bfe5","AVL","Lucas Digne"],
-fen:["Fenerbahçe","#002d72","#ffed00","FEN","Ederson,N’Golo Kanté"],
-gal:["Galatasaray","#a90432","#fdb912","GAL","Leroy Sané,Victor Osimhen"],
-alh:["Al-Hilal","#0a4ba2","#ffffff","HIL","Kalidou Koulibaly,Theo Hernández"],
-aln:["Al-Nassr","#fdd400","#1b3a8c","NAS","Cristiano Ronaldo,Kingsley Coman"],
-ali:["Al-Ittihad","#ffd100","#111111","ITT","Fabinho"],
-ala:["Al-Ahli","#0b7a3b","#ffffff","AHL","Riyad Mahrez,Franck Kessié"],
-mia:["Inter Miami","#f7b5cd","#231f20","MIA","Jordi Alba,Lionel Messi,Luis Suárez"],
-lafc:["Los Angeles FC","#111111","#c39e6d","LAF","Hugo Lloris,Son Heung-min"],
-om:["Olympique de Marseille","#2faee0","#ffffff","OM","Steve Mandanda,Benjamin Pavard"],
-ol:["Olympique Lyonnais","#1a3f8f","#e30613","OL","Alexandre Lacazette,Moussa Dembélé"],
-asm:["AS Monaco","#e51b22","#ffffff","ASM","Djibril Sidibé,Wissam Ben Yedder"],
-losc:["LOSC Lille","#e01e13","#1a2a5c","LOSC","Olivier Giroud"],
-mhsc:["Montpellier","#f47920","#1a2a5c","MHSC","Andy Delort"],
-sev:["FC Séville","#f2f2f2","#d6001c","SEV","Steven Nzonzi"],
-aja:["Ajax","#d2122e","#ffffff","AJX","Hakim Ziyech"],
-wob:["VfL Wolfsburg","#65b32e","#ffffff","WOB","Christian Eriksen"],
-eve:["Everton","#003399","#ffffff","EVE","Idrissa Gueye"],
-san:["Santos","#f4f4f4","#111111","SAN","Pelé,Neymar"]
-};
-const CLUB_DE={};Object.keys(CLUBS).forEach(c=>CLUBS[c][4].split(",").forEach(n=>CLUB_DE[n]=c));
-document.head.insertAdjacentHTML("beforeend",`<style>.club{margin-top:16px;display:flex;flex-direction:column;align-items:center;gap:8px;filter:drop-shadow(0 0 16px var(--rc))}
-.crest{position:relative;width:84px;height:98px;display:flex;align-items:center;justify-content:center;clip-path:polygon(0 0,100% 0,100% 60%,50% 100%,0 60%);background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%);animation:zin .9s .25s cubic-bezier(.2,1.4,.4,1) backwards}
-.posb .crest b{display:block;font:800 1.15rem Georgia,serif;color:#fff;text-shadow:0 0 3px #000,0 0 6px #000;margin-top:-14px}
-.crest img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-.crest.lg{clip-path:none;background:none}.posb .crest.lg b{display:none}
-#pk.clb .ex{display:none}
-.club em{font-style:normal;color:#fff;letter-spacing:2px;text-transform:uppercase;font-size:.8rem;opacity:.9;animation:sld .6s .4s ease-out backwards}</style>`);
-new MutationObserver(()=>{try{const b=$("#pk").querySelector(".posb");if(!b||b.querySelector(".club"))return;const key=CLUB_DE[st.pc.n],c=CLUBS[key];if(!c)return;$("#pk").classList.add("clb");
-b.insertAdjacentHTML("beforeend",`<div class="club"><div class="crest" style="--a:${c[1]};--b:${c[2]}"><img src="clubs/${key}.png" alt="" onload="this.parentNode.classList.add('lg')" onerror="this.remove()"><b>${c[3]}</b></div><em>${c[0]}</em></div>`)}catch(e){}}).observe($("#pk"),{childList:true,subtree:true});
 $("#logo").onclick=()=>home();$("#mn").onclick=()=>openMenu();
 let tt;new MutationObserver(()=>{clearTimeout(tt);tt=setTimeout(chk,500)}).observe(app,{childList:true});
 if(typeof _home==="function"&&cur===_home)home();setTimeout(chk,800);
 })();
 </script>
+</body></html>
