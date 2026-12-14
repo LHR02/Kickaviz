@@ -2,7 +2,7 @@
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kickaviz</title>
-<meta name="description" content="Le quiz de vision de jeu pour footballeurs : 11 postes, cartes de joueurs à collectionner, entraînements et défi du jour.">
+<meta name="description" content="Le site pouvant develloper la vision de jeu au football,collectioner des cartes de joueurs connus,crée ton equipe de reve et ameliore ton niveau physique, cree tes propre entrainements personalisée en fonction de ton poste. Ameliore ta carte suivant ton championnat et tout sa gratuitement">
 <meta name="theme-color" content="#0b1220">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Kickaviz">
 <meta property="og:title" content="Kickaviz – Augmente ton niveau au foot">
@@ -117,9 +117,9 @@ main{padding-bottom:130px}
 .sp{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--rc);animation:rise 2.4s ease-out infinite}@keyframes rise{from{transform:translateY(0) scale(1);opacity:1}to{transform:translateY(-70vh) scale(.2);opacity:0}}
 
 #pk.t0 .rays{display:none}.t0 .packb{animation-duration:.9s}.t0 .fcard{animation:slup .6s ease-out;box-shadow:0 0 30px var(--rc)}@keyframes slup{from{transform:translateY(80px) scale(.9);opacity:0}}
-#pk.t1 .rays{animation-duration:26s;opacity:.3}.t1 .packb{animation-duration:1.3s}.t1 .fcard{animation:flp .9s cubic-bezier(.2,.8,.2,1)}
-#pk.t2 .rays{animation-duration:8s;opacity:.7}.t2 .packb{animation-duration:1.5s}
-#pk.t3 .rays{animation-duration:4s;opacity:.9}.t3 .packb{animation-duration:2.3s}.t3 .fcard{animation:lgd 1.4s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 110px 20px var(--rc)}
+#pk.t1 .rays{animation-duration:26s;opacity:.3}.t1 .packb{animation: duration 2.2em;s}.t1 .fcard{animation:flp .9s cubic-bezier(.2,.8,.2,1)}
+#pk.t2 .rays{animation-duration:8s;opacity:.7}.t2 .packb{animation: duration 2em;5s}
+#pk.t3 .rays{animation-duration:4s;opacity:.9}.t3 .packb{animation: duration 3.5em;s}.t3 .fcard{animation:lgd 1.4s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 110px 20px var(--rc)}
 @keyframes lgd{0%{transform:translateY(-120vh) rotate(25deg) scale(1.4);opacity:0}60%{transform:translateY(14px) scale(1.06);opacity:1}100%{transform:none}}
 #pk.shk .pkst{animation:scr .5s linear 3}@keyframes scr{20%{transform:translate(-9px,5px)}40%{transform:translate(9px,-7px)}60%{transform:translate(-7px,-5px)}80%{transform:translate(7px,7px)}}
 .ring{position:absolute;left:50%;top:50%;width:20px;height:20px;margin:-10px 0 0 -10px;border:5px solid var(--rc);border-radius:50%;animation:rg 1.3s ease-out forwards;z-index:3}@keyframes rg{to{transform:scale(70);opacity:0}}
@@ -141,7 +141,7 @@ html[data-calm] *,html[data-calm] *::before,html[data-calm] *::after{animation:n
 @media (prefers-reduced-motion:reduce){.packb,.fcard,.flg,.posb,.rays,.sweep,.sp{animation:none}}
 .qo{display:grid;gap:10px;margin-top:12px}.qb{text-align:left;background:var(--card);border:2px solid var(--bd);border-radius:14px;padding:12px 14px;color:var(--tx);font:inherit}.qb.qy{border-color:#16a34a;background:color-mix(in srgb,#16a34a 22%,var(--card))}.qb.qn{border-color:#dc2626;background:color-mix(in srgb,#dc2626 20%,var(--card))}.qb.qx{opacity:.55}
 
-/* ===== CARTES V2 : holo, 3D, particules ===== */
+/* ===== CARTES V3 : holo, 3D, particules ===== */
 @property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
 @keyframes spinAng{to{--ang:360deg}}
 @keyframes holoDrift{from{background-position:0% 0%}to{background-position:100% 100%}}
@@ -1356,7 +1356,7 @@ function home(){
  app.querySelectorAll(".pos").forEach(b=>b.onclick=()=>start(b.dataset.k));
  app.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{LV=+b.dataset.l;try{localStorage.setItem("vdjlv",LV)}catch(e){}app.querySelectorAll(".seg button").forEach(x=>x.classList.toggle("on",x==b))});
  scrollTo(0,0)}
-const ACS=["#16a34a","#2563eb","#ea580c","#7c3aed","#dc2626","#0891b2","#db2777","#ca8a04","#0d9488","#475569","#84cc16"];
+const ACS=["#14b8a6,#08679f,#16a34a","#2563eb","#ea580c","#7c3aed","#dc2626","#0891b2","#db2777","#ca8a04","#0d9488","#475569","#84cc16"];
 let S={fn:0,th:0,ac:0,lg:"fr",fs:1,ra:0,ct:1,hn:0,cm:0,lo:0},cur=()=>{};try{Object.assign(S,JSON.parse(localStorage.getItem("vdjs")||"{}"))}catch(e){}
 const TX={fr:{title:"Kickaviz",tag:"Lis le jeu comme un pro 🔥",sub:"10 situations de match, une note sur 20 et des corrections pour progresser.",s1:"postes",s2:"situations",s3:"niveaux",cta:"Commencer",lv:"1. Ton niveau",ps:"2. Ton poste",pr:"Ta progression",last:"Derniers quiz",none:"Fais ton premier quiz : ta progression par type d’action apparaîtra ici.",lvn:["Débutant","Confirmé","Pro","Hardcore"],lvd:["QCM + indice","Notation standard","Chrono, notation stricte","Questions très dures"],grp:["Gardien","Défense","Milieu","Attaque"],ph:"Écris ta réponse ici…",ok:"Valider",q:"Question",hint:n=>`Indice : ta réponse contient ${n} idées.`,score:"Ta note",corr:"Corrections pour progresser",exp:"Réponse attendue",nxt:"Pour la prochaine fois",miss:"Idées oubliées",you:"Ta réponse",good:"Bien vu !",again:"Rejouer",home:"Accueil et progression",m:["Parfait, tu lis le jeu comme un pro !","Très bien, il reste quelques détails.","Bonne base. Lis les corrections et recommence.","Pas grave : les corrections te donnent la méthode."],set:"Paramètres",th:"Thème",tho:["Auto","Clair","Sombre","Bleu nuit","Sable"],ac:"Couleur",lg:"Langue",lgn:"Change l’interface. Les questions restent en français pour l’instant.",fs:"Taille du texte",rs:"Effacer ma progression",rsq:"Appuie encore pour confirmer",done:"Fermer"},
 en:{title:"Kickaviz",tag:"Read the game like a pro 🔥",sub:"10 match situations, a score out of 20 and corrections to help you improve.",s1:"positions",s2:"situations",s3:"levels",cta:"Start",lv:"1. Your level",ps:"2. Your position",pr:"Your progress",last:"Latest quizzes",none:"Take your first quiz: your progress by action type will show here.",lvn:["Beginner","Intermediate","Pro","Hardcore"],lvd:["Hint + lenient marking","Standard marking","Timer, strict marking","Very hard questions"],grp:["Goalkeeper","Defence","Midfield","Attack"],ph:"Type your answer here…",ok:"Submit",q:"Question",hint:n=>`Hint: your answer contains ${n} ideas.`,score:"Your score",corr:"Corrections to improve",exp:"Expected answer",nxt:"Next time",miss:"Missing ideas",you:"Your answer",good:"Well spotted!",again:"Play again",home:"Home and progress",m:["Perfect, you read the game like a pro!","Very good, a few details left.","Good start. Read the corrections and try again.","No worries: the corrections show you the method."],set:"Settings",th:"Theme",tho:["Auto","Light","Dark","Navy","Sand"],ac:"Colour",lg:"Language",lgn:"Changes the interface. Quiz questions stay in French for now.",fs:"Text size",rs:"Clear my progress",rsq:"Tap again to confirm",done:"Close",cat:{"Sans ballon":"Off the ball","Offensif":"Attacking","Défensif":"Defending","Contre-attaque":"Counter-attack"}}};
