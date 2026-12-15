@@ -1672,8 +1672,8 @@ function drawP(k,ix){
  const tiers=PL[k].split(";").map(s=>s.split(",").map(x=>{const i=x.lastIndexOf(" ");return{n:x.slice(0,i),f:x.slice(i+1)}}));let j=ix;while(!(tiers[j]&&tiers[j].length)&&j>0)j--;
  const own=new Set(P.cards.map(c=>c.p)),a=tiers[j],fr=a.filter(p=>!own.has(p.n+" "+p.f)),pool=fr.length?fr:a,p=pool[Math.random()*pool.length|0],h=[...p.n].reduce((s,ch)=>s+ch.charCodeAt(0),0);
  return{...p,ix:j,r:[70,77,85,92][j]+h%7}}
-const CODES=NOEL:{pack:3 Legende},SUPERBALLONS:{coins:1212},BONNEANNEE:{coins:5000},GONZALO:{coins:200},PSG:{ch:[{n:"Bradley Barcola",f:"🇫🇷",k:"ALG",ix:2},{n:"Désiré Doué",f:"🇫🇷",k:"ALD",ix:2},{n:"Marquinhos",f:"🇧🇷",k:"D",ix:2}]},VISIONFOOT:{pack:2},LHR:{n:"Eden Hazard",f:"🇧🇪",k:"ALG",ix:3},OG:{n:"Luka Modrić",f:"🇭🇷",k:"M",ix:3},ARGENTINE:{n:"Diego Maradona",f:"🇦🇷",k:"MOC",ix:3},CDM:{coins:800},KICKAVIZ:{coins:200},GOAL:{coins:50},GOLAZO:{coins:100},NOEL:{n:"Kylian Mbappé",f:"🇫🇷",k:"BU",ix:2},ICONE:{disc:1}};
-const PRC=[100,150,250,400],GAIN=[30,50,100,200];
+const CODES={PSG:{ch:[{n:"Bradley Barcola",f:"🇫🇷",k:"ALG",ix:2},{n:"Désiré Doué",f:"🇫🇷",k:"ALD",ix:2},{n:"Marquinhos",f:"🇧🇷",k:"D",ix:2}]},VISIONFOOT:{pack:2},LHR:{n:"Eden Hazard",f:"🇧🇪",k:"ALG",ix:3},OG:{n:"Luka Modrić",f:"🇭🇷",k:"M",ix:3},ARGENTINE:{n:"Diego Maradona",f:"🇦🇷",k:"MOC",ix:3},CDM:{coins:800},KICKAVIZ:{coins:200},GOAL:{coins:50},GOLAZO:{coins:100},NOEL:{n:"Kylian Mbappé",f:"🇫🇷",k:"BU",ix:2},ICONE:{disc:1}};
+const PRC=[100,150,250,400],GAIN=[10,50,100,200];
 const DK=n=>new Date(Date.now()-n*864e5).toISOString().slice(0,10),DRW=[20,30,40,60,80,100],VAL=[15,40,80,160];
 const dupInfo=()=>{const seen={},ex=[];P.cards.forEach((c,i)=>{if(seen[c.p])ex.push(i);else seen[c.p]=1});return{ex,v:ex.reduce((a,i)=>a+VAL[P.cards[i].ix||0],0)}};
 const LOTS=[{n:"Duo Or",e:"🥇🥇",t:[2,2],p:450,o:500},{n:"Duo Icônes",e:"💎💎",t:[3,3],p:700,o:800},{n:"Pack Légende",e:"💎🥇🥇",t:[3,2,2],p:800,o:900}];
